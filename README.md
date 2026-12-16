@@ -4,7 +4,7 @@
 
 I used 25 years of MODIS satellite data in Google Earth Engine to follow vegetation greenness (NDVI) before and after every large wildfire (100 km² or more) that burned in northern Saskatchewan from 2003 to 2020.
 
-*Course project, GIS 512 (Google Earth Engine), NC State University · Michely Coimbra*
+*Course project, GIS 512: Introduction to Environmental Remote Sensing, NC State University · Michely Coimbra*
 
 ![Recovery curve](images/recovery_curve.png)
 

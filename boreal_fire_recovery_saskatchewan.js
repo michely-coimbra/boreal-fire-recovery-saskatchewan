@@ -1,7 +1,7 @@
 // =====================================================================
 // Boreal Forest Recovery After Wildfire, Northern Saskatchewan
 // Author: Michely Coimbra
-// Course project: GIS 512 (Google Earth Engine), NC State University
+// Course project: GIS 512: Introduction to Environmental Remote Sensing, NC State University
 // =====================================================================
 //
 // QUESTION
